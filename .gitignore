@@ -69,3 +69,4 @@ dist/
 *.sql
 *.dump
 vault_backup.sql
+railway_env_For_stroage.txt
